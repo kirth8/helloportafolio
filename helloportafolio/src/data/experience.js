@@ -1,5 +1,18 @@
 const experiences = [
   {
+    title: "Desarrollador Full Stack & Mobile — Pingüi: Learn Through Stories",
+    role: "Proyecto independiente",
+    location: "Machala, Ecuador",
+    date: "01/2026 - 04/2026",
+    description: [
+      "Diseñé y desarrollé una aplicación móvil para el aprendizaje de idiomas mediante historias interactivas utilizando React Native y Expo.",
+      "Implementé autenticación, gestión de usuarios y progreso de aprendizaje utilizando Supabase y servicios backend con Node.js.",
+      "Integré Google Play Billing y Google AdMob para implementar suscripciones y monetización mediante publicidad.",
+      "Gestioné el despliegue y publicación de la aplicación mediante Render y Google Play Console, incluyendo configuración de servicios, pruebas y preparación para producción."
+    ],
+    image: `${process.env.PUBLIC_URL}/img/Pingui.png`,
+  },
+  {
     title: "CARSAT Rastreo Satelital",
     role: "Soporte Técnico y Mantenimiento Web",
     location: "Machala, Ecuador",

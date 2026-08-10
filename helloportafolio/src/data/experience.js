@@ -10,7 +10,7 @@ const experiences = [
       "Integré Google Play Billing y Google AdMob para implementar suscripciones y monetización mediante publicidad.",
       "Gestioné el despliegue y publicación de la aplicación mediante Render y Google Play Console, incluyendo configuración de servicios, pruebas y preparación para producción."
     ],
-    image: `${process.env.PUBLIC_URL}/img/Pingui.png`,
+    image: `${process.env.PUBLIC_URL}/img/Pingui-1.JPG`,
   },
   {
     title: "CARSAT Rastreo Satelital",
